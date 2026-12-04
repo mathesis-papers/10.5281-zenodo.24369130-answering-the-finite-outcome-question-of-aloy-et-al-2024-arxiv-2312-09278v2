@@ -1,0 +1,9 @@
+kind = "academic"
+editions = ["en"]
+aspect = "4:3"
+short_author = "H. Ma and W. Zhang"
+short_title = "Spin-one rotation boxes"
+navigation_symbols = false
+
+[title]
+en = "Spin-one rotation boxes with finitely many outcomes"

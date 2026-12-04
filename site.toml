@@ -1,0 +1,14 @@
+[site]
+repo = "mathesis-papers/spin-one-rotation-boxes"
+base_url = "https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/"
+post_build = ["bash", "-c", '''if [ -f docs/layer-mathesis/mathesis ]; then exec bash docs/layer-mathesis/mathesis site; else printf '%s\n' 'Mathesis post-build skipped: layer launcher is absent from repository being built'; fi''']
+languages = ["zh", "en"]
+[site.title]
+zh = "Answering the finite-outcome question of Aloy et al. (2024), arXiv:2312.09278v2, end of §IV.B.3, p. 17: an extension of their binary spin-one theorem"
+en = "Answering the finite-outcome question of Aloy et al. (2024), arXiv:2312.09278v2, end of §IV.B.3, p. 17: an extension of their binary spin-one theorem"
+[trureturing]
+repo = "the-omega-institute/trureturing"
+branch = "dev"
+[books]
+order = ["spin-one-rotation-boxes"]
+hide = []

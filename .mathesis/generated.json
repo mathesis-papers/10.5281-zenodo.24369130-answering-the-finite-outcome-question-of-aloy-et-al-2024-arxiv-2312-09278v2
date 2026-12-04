@@ -10,13 +10,13 @@
     "manuscript/README.md",
     "manuscript/metadata.json",
     "manuscript/note.tex",
+    "manuscript/original-source.archive",
     "manuscript/verification.txt",
     "manuscript/verify.py",
     "manuscript/verify_corollaries.py",
     "manuscript/verify_scalar.py",
     "paper.json",
-    "paper.pdf",
-    "source.archive"
+    "paper.pdf"
   ],
   "generator_version": "0.1.0",
   "sha256": {
@@ -30,13 +30,13 @@
     "manuscript/README.md": "bc7f56b39bfa1df61000edb0ecf8adb30b257955822c055cdc15eb6b4632ea08",
     "manuscript/metadata.json": "78d67dd90141ee894e84aa22afe6cf0403d58d5bb15d001de6dc44cc28c33817",
     "manuscript/note.tex": "5dbff3d588fc502d19e58e447be24a9412658dfa1d3668738f6f14c293d9317d",
+    "manuscript/original-source.archive": "537449af9f7245ff2d236654a888d3cb56f9f24f2674e76cd8a82366e137df95",
     "manuscript/verification.txt": "1823193131ea11b5297d222d97432401deb9296bc488a8020b49eb1895e92b72",
     "manuscript/verify.py": "5e1f7ca14b457b8b9499d3c99d4272c07711f0cd58308879a923774487874ca2",
     "manuscript/verify_corollaries.py": "3086021b7832c84a72537e163cae99dbdcd76397e3c8091631e946f348fbafa0",
     "manuscript/verify_scalar.py": "6d497c0435ded189e537c44aa7bd97d1effc41ac9edd5a64a89498ff1a6d2194",
-    "paper.json": "f8c4cf82e30e12d4aa7b095d5eb6311a2ba80a647d523e617f266ea02b8ec53c",
-    "paper.pdf": "a5de02377457244209ac992f4c6513cb6dc7d1b161a43c0e7fa2706c59f0ea7e",
-    "source.archive": "537449af9f7245ff2d236654a888d3cb56f9f24f2674e76cd8a82366e137df95"
+    "paper.json": "900c838fb2250aca43eb505fcf7db140fd03226a26666ebe230525b197307beb",
+    "paper.pdf": "a5de02377457244209ac992f4c6513cb6dc7d1b161a43c0e7fa2706c59f0ea7e"
   },
-  "snapshot_identity": "3b84d237723fb9648b90b84b212b27ac74221fcd98f155ad5d308c1fa471b169"
+  "snapshot_identity": "e07c5cd78de3942b0c5436d755f342d16d616bbddebf3146be5356c33542d75a"
 }

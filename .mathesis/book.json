@@ -1,0 +1,113 @@
+{
+  "book": "spin-one-rotation-boxes",
+  "pending_claims": [],
+  "results": {
+    "three-or-more": {
+      "claim": "collected:spin-one-rotation-boxes:2:s1",
+      "gids": [
+        "D5/S3/Quantum/Measurement/RotationBoxes/SpinOneRotationBoxes.result"
+      ],
+      "comparison_verdict": "same",
+      "compared_public_gid": "D5/S3/Quantum/Measurement/RotationBoxes/SpinOneRotationBoxes.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8"
+    },
+    "balanced-qutrit": {
+      "claim": "collected:spin-one-rotation-boxes:2:s1",
+      "gids": [],
+      "comparison_verdict": "special case",
+      "compared_public_gid": "D5/S3/Quantum/Measurement/RotationBoxes/SpinOneRotationBoxes.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "formalization_request": {
+        "label": "Balanced pure qutrit realization for all finite nonempty spin-one families",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/370"
+      }
+    },
+    "scalar-gram": {
+      "claim": "collected:spin-one-rotation-boxes:2:s2",
+      "gids": [],
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8"
+    },
+    "diagonal-sum": {
+      "claim": "collected:spin-one-rotation-boxes:2:s3",
+      "gids": [],
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8"
+    },
+    "postprocessing": {
+      "claim": "collected:spin-one-rotation-boxes:2:s4",
+      "gids": [],
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "formalization_request": {
+        "label": "Stochastic relabeling of spin-one outcomes preserves the same pure state and rotation",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/371"
+      }
+    },
+    "lower-spin": {
+      "claim": "collected:spin-one-rotation-boxes:2:s5",
+      "gids": [],
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "formalization_request": {
+        "label": "Finite-outcome spin zero and spin one-half with fixed scalar and equatorial states",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/372"
+      }
+    },
+    "gram-feasibility": {
+      "claim": "collected:spin-one-rotation-boxes:2:s6",
+      "gids": [],
+      "comparison_verdict": "variant",
+      "compared_public_gid": "D5/S3/Quantum/Measurement/RotationBoxes/SpinOneRotationBoxes.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "formalization_request": {
+        "label": "Unconstrained positive-Gram feasibility characterizes quantum spin-one families",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/373"
+      }
+    },
+    "dimension-three": {
+      "claim": "collected:spin-one-rotation-boxes:2:s7",
+      "gids": [],
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "formalization_request": {
+        "label": "A binary spin-one family requiring dimension three",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/374"
+      }
+    },
+    "no-fixed-state": {
+      "claim": "collected:spin-one-rotation-boxes:2:s8",
+      "gids": [],
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "formalization_request": {
+        "label": "No fixed density state is universal for binary spin-one families",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/375"
+      }
+    },
+    "four-track-boundary": {
+      "claim": "collected:spin-one-rotation-boxes:2:s9",
+      "gids": [],
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "formalization_request": {
+        "label": "Four-track positive Gram counterexample to reversal diagonalization",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/376"
+      }
+    }
+  },
+  "stage": "complete",
+  "titles": {
+    "en": "Answering the finite-outcome question of Aloy et al. (2024), arXiv:2312.09278v2, end of §IV.B.3, p. 17: an extension of their binary spin-one theorem",
+    "zh": "Answering the finite-outcome question of Aloy et al. (2024), arXiv:2312.09278v2, end of §IV.B.3, p. 17: an extension of their binary spin-one theorem"
+  },
+  "version": 2,
+  "work": "spin-one-rotation-boxes"
+}

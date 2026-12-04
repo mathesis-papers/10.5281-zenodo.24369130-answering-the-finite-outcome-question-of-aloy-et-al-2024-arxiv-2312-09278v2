@@ -34,3 +34,47 @@ Haobo Ma, Wenlin Zhang (2026). Answering the finite-outcome question of Aloy et 
 For a ready paper-owned target, read its statement, mathematical value and source in `lean/targets.json`, then the exact proposition in `lean/targets/TARGET_ID/Target.lean`. In GitHub's browser editor, edit `lean/proofs/TARGET_ID/Solution.lean` and optional helpers under `lean/proofs/TARGET_ID/Modules/`, then open one target per pull request. Read the **Mathesis paper proof** check on that revision. This route needs no local Rust or Lean build, NyxID API token or shared-request registration. See [CONTRIBUTING.md](CONTRIBUTING.md) for the proof declaration, optional local setup and other contribution routes.
 
 Mathesis aggregates paper targets and existing shared requests in one task pool and leaderboard, preserving original proof evidence and existing credit eligibility. Original paper authors and proof contributors remain separate; `formalization/nodes.json` retains the projected statement evidence and attribution. If this repository has no ready paper-owned target, follow the target's linked action in the Mathesis task pool.
+
+<!-- Mathesis generated repository guide; refresh with paper.py front. -->
+
+## Reading and materials
+
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/spin-one-rotation-boxes/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/spin-one-rotation-boxes/en/)
+
+[Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
+
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/spin-one-rotation-boxes/slides/) ([sources](books/spin-one-rotation-boxes/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/spin-one-rotation-boxes/films/) ([sources](books/spin-one-rotation-boxes/films/))
+
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/mathesis-materials.json).
+
+## Book and formalization
+
+Catalog formalization status above is separate from the statement comparisons below. A nearby declaration does not verify the complete written result.
+
+| Book result | Comparison with formal base | Compared declaration |
+|---|---|---|
+| `three-or-more` | same | `D5/S3/Quantum/Measurement/RotationBoxes/SpinOneRotationBoxes.result` |
+| `balanced-qutrit` | special case | `D5/S3/Quantum/Measurement/RotationBoxes/SpinOneRotationBoxes.result` |
+| `scalar-gram` | none | — |
+| `diagonal-sum` | none | — |
+| `postprocessing` | none | — |
+| `lower-spin` | none | — |
+| `gram-feasibility` | variant | `D5/S3/Quantum/Measurement/RotationBoxes/SpinOneRotationBoxes.result` |
+| `dimension-three` | none | — |
+| `no-fixed-state` | none | — |
+| `four-track-boundary` | none | — |
+
+Book stage: **complete**; 0 pending claims. [Statement comparisons](.mathesis/review.json).
+
+## Repository map
+
+| Zone | Location |
+|---|---|
+| Paper record | `paper.json`, `CITATION.cff`, `paper.pdf`, `manuscript/`, `formalization/nodes.json`, `LICENSES/`, `.mathesis/` |
+| Content | `books/spin-one-rotation-boxes/`: Chinese/English text, figures, visualizations, videos, slides, assets |
+| Machinery | Upstream and layer managed paths; update with `tbook template update` |
+| Repository front | This README, changelog, contribution guide, licence, project/site/pin configuration, `template.d/` |
+
+See [the enforced layout](docs/layer-mathesis/LAYOUT.md). Preparation run records and built outputs stay outside the committed tree.

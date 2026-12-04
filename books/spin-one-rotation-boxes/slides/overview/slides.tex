@@ -1,0 +1,91 @@
+\documentclass{beamer}
+\input{tbook-deck}
+\title{Spin-one rotation boxes with finitely many outcomes}
+\author{Haobo Ma \and Wenlin Zhang}
+\institute{ChronoAI Pte Ltd, Singapore\\Wenlin Zhang also: National University of Singapore}
+\date{Based on manuscript version 2}
+\begin{document}
+% Manuscript: Title, abstract, version 2.
+\begin{frame}
+  \titlepage
+  \note{This presentation explains a construction from the paper by Haobo Ma and Wenlin Zhang. Begin with a dial and three lights, not with matrix notation. The challenge is simultaneous realization of whole probability curves.}
+\end{frame}
+% Manuscript: Sections 1--4.
+\begin{frame}{Outline}
+  \tableofcontents
+  \note{First contrast the two box models. Then follow the matrix sum from scalar positivity to a shared measurement. End by separating what the construction proves from what it does not.}
+\end{frame}
+\section{The question}
+% Manuscript: Section 1, probability and Born rules.
+\begin{frame}{Can one dial drive three lights?}
+  \[
+  p_R=\frac{1+\cos\theta}{4},\qquad p_G=\frac{1+\cos 2\theta}{4},\qquad
+  p_B=1-p_R-p_G.
+  \]
+  \begin{itemize}
+  \item A general box gives nonnegative degree-two curves summing to one.
+  \item A quantum box uses one state and one fixed POVM at all angles.
+  \item Frequency labels $-1,0,1$ give differences $0,\pm1,\pm2$.
+  \end{itemize}
+  \note{At angle zero, red and green are equally likely and blue is dark. At $\pi/2$, green is dark and blue has probability $3/4$. Both single rows are easy; the question is whether the whole table can use the same apparatus.}
+\end{frame}
+% Manuscript: Theorem 1 and Section 5; Aloy et al., end of Section IV.B.3.
+\begin{frame}{From the binary theorem to a finite menu}
+  \begin{bookresult}{three-or-more}
+  At least three outcomes: $\mathcal Q_1^{\mathcal A}=\mathcal R_1^{\mathcal A}$.
+  \end{bookresult}
+  \begin{bookresult}{balanced-qutrit}
+  For every finite nonempty menu, the equality has a pure qutrit realization with diagonal rotation and amplitudes $(\sqrt t,\sqrt{1-2t},\sqrt t)$, $0\le t\le 1/2$.
+  \end{bookresult}
+  \note{Aloy and coauthors proved the binary equality and asked about menus of size at least three. Their pure-state theorem already applies to quantum correlations. The main construction adds quantum realizability for general spin-one curves, with explicit balanced outer populations. The first block states the scope of the public Lean result.}
+\end{frame}
+\section{The construction}
+% Manuscript: Section 2, Lemmas 2 and 3.
+\begin{frame}{Positive matrices are only the first step}
+  Put $v=(e^{-i\theta},1,e^{i\theta})^T$ and $q_Q=v^*Qv$.
+  \begin{enumerate}
+  \item Represent each nonnegative curve by $Q_a\succeq0$.
+  \item Average $B_a=(Q_a+JQ_a^TJ)/2$; the curve stays unchanged.
+  \item For $C=\sum_a B_a$, $C_{01}=C_{12}$ and $C_{00}=C_{22}$.
+  \end{enumerate}
+  \[
+  q_C=1\quad\Longrightarrow\quad C_{01}+C_{12}=0,\quad C_{02}=0.
+  \]
+  \note{Shift to a minimum of a scalar curve and subtract it. The remaining double zero yields the factor $1-\cos\theta$ times a nonnegative single wave. That gives a positive Gram matrix. For the sum, reversal pairs the two first-frequency routes; adding to zero is now enough to force both entries to vanish. The end-to-end term vanishes independently.}
+\end{frame}
+% Manuscript: Section 3, equation for effects.
+\begin{frame}{Normalize only where the state has weight}
+  \[
+  C=\operatorname{diag}(t,1-2t,t),\quad D=\sqrt C,\quad
+  P=\operatorname{proj}_{\operatorname{supp}C}.
+  \]
+  Let $M$ be inverse square root on the support and zero off it.
+  \[
+  E_a=MB_aM+\frac{I-P}{|\mathcal A|},\quad
+  \sum_aE_a=I,\quad DE_aD=B_a.
+  \]
+  \note{If a diagonal coordinate of $C$ vanishes, positivity forces the corresponding row and column of every $B_a$ to vanish. The added effects on $I-P$ are invisible to $U_\theta\psi=Dv$, but complete the identity. This handles both endpoints of $t$ and a singleton menu. Expanding the trace gives the reverse inclusion.}
+\end{frame}
+\section{Scope and limits}
+% Manuscript: Section 4, Corollaries 7--9.
+\begin{frame}{Three boundaries worth remembering}
+  \begin{itemize}
+  \item Two dimensions cannot give both nonzero harmonics in the same spin-one curve.
+  \item A fixed state that gives $(1+\cos2\theta)/2$ cannot also give $(1+\cos\theta)/2$ by changing the measurement alone.
+  \item Four tracks leave three first-harmonic routes: $1,-2,1$ can survive reversal and still sum to zero.
+  \end{itemize}
+  \note{For the dimension bound, two labels give at most one positive difference. For the fixed-state obstruction, the extreme probabilities at $0$ and $\pi/2$ force orthogonality of each supporting vector to its rotated copy; the real part of that inner product is the middle weight. The four-track example limits this technique, not the existence of higher-spin realizations in general.}
+\end{frame}
+% Manuscript: Section 5 and bibliography.
+\begin{frame}{Sources and take-away}
+  \begin{itemize}
+  \item Aloy et al., \emph{Spin-bounded correlations}, CMP 405, 292 (2024). Binary result: Thm.~6; finite-outcome question: arXiv:2312.09278v2, \S IV.B.3, p.~17.
+  \item Ma and Zhang, version 2, \href{https://doi.org/10.5281/zenodo.24369131}{10.5281/zenodo.24369131}.
+  \item Scalar positivity builds one curve. Reversal averaging makes all the curves share a single measurement.
+  \end{itemize}
+  \note{Credit the earlier fixed-spectrum timeline characterization for the diagonal-sum viewpoint. The distinctive move here is to obtain that diagonal sum automatically at spin one. The argument does not settle unrelated higher-spin, classicality or Bell questions.}
+\end{frame}
+\appendix
+% Manuscript: Statement scope, Sections 1 and 5.
+\FormalVerification
+\end{document}

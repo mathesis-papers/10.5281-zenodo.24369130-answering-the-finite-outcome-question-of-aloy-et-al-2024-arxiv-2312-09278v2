@@ -1,0 +1,19 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "scenes": [
+    {"id":"lights","name":"One dial, three lights","lead":0.5,"tail":0.6,"lines":[
+      ["Turn a dial. One of three lights flashes: red, green, or blue.","转动旋钮，红、绿、蓝三盏灯中会亮起一盏。"],
+      ["Red follows a wave that cycles once per turn. Green cycles twice. Blue gets the leftover probability.","红灯概率每圈起伏一次，绿灯两次，蓝灯取得剩余的概率。"],
+      ["The odds add to one. Can the same quantum state and measurement supply all three curves?","概率之和为一。但同一个量子态与同一套测量能同时给出三条曲线吗？"]]},
+    {"id":"routes","name":"Frequency routes","lead":0.5,"tail":0.6,"lines":[
+      ["Imagine three phase tracks. Each nonnegative curve can be written using a positive matrix on the tracks.","想象三条相位轨道。每条非负曲线都能用轨道上的正半定矩阵表示。"],
+      ["The two neighboring pairs carry the same frequency. They can cancel without being zero separately.","两对相邻轨道贡献同一频率。它们可以相互抵消，却各自不为零。"],
+      ["Average each matrix with its reversed transpose. The curves stay the same, but the two neighboring contributions to the sum are now equal.","把每个矩阵与其倒序转置取平均。曲线不变，但总矩阵中相邻的两项变得相等。"],
+      ["Equal numbers that add to zero must both be zero. The end to end term vanishes on its own.","相等的两项加起来为零，便各自为零；连接两端的项单独为零。"]]},
+    {"id":"state","name":"One shared state","lead":0.5,"tail":0.8,"lines":[
+      ["Only the diagonal weights survive, with equal weights on the two outer tracks. Their square roots are the state amplitudes.","只剩对角权重，两端权重相等。三个权重的平方根就是状态振幅。"],
+      ["Normalize where those weights are positive. Any missing part of the measurement can be split across the outcomes, because the state never visits a zero weight track.","只在正权重处归一化。状态从不用零权重轨道，所以缺少的测量部分可分给各个结果。"],
+      ["That builds a shared measurement for any finite nonempty menu at spin one. The state can still depend on the curves.","这样就为任意有限非空的自旋一结果集构造出共用测量。所选状态仍可随曲线而变。"]]}
+  ]
+}

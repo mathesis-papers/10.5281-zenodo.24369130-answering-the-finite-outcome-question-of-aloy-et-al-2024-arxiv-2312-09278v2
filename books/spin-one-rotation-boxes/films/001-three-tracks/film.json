@@ -1,0 +1,27 @@
+{
+  "duration": "1:13",
+  "id": "001-three-tracks",
+  "lean": [],
+  "narration": {
+    "engine": "Kokoro-82M v1.0 (onnx)",
+    "language": "en",
+    "voice": "af_heart"
+  },
+  "outputs": {
+    "cover": "spin-one-rotation-boxes_001_cover.jpg",
+    "narrated_720p": "spin-one-rotation-boxes_001_720p_narrated.mp4"
+  },
+  "publication_basis": "pinned",
+  "released": "2026-11-20",
+  "resolution": "1280x720@30",
+  "style": "trureturing cyberpunk · deterministic canvas",
+  "subject": "https://doi.org/10.5281/zenodo.24369131",
+  "subtitles": [
+    "zh",
+    "en"
+  ],
+  "summary": "Three outcome curves, two frequency routes, and one shared quantum measurement.",
+  "summary_zh": "从三条概率曲线和两条同频路径，到一套共用的量子测量。",
+  "title": "Three tracks make a rotation box",
+  "title_zh": "旋转盒的三条音轨"
+}

@@ -1,0 +1,68 @@
+{
+  "scope": "Public statement correspondence, not a manuscript review. Scope is bounded to the inspected pin and related sources. A null compared_public_gid means no comparable public frozen declaration was located in that scope, not that no internal checked proof exists.",
+  "lean_source": "https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Quantum/Measurement/RotationBoxes/SpinOneRotationBoxes.lean",
+  "frozen_state": "https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/Golden/Frozen/state/D5/S3/Quantum/Measurement/RotationBoxes/SpinOneRotationBoxes.lean.json",
+  "source_version_doi": "10.5281/zenodo.24369131",
+  "results": {
+    "three-or-more": {
+      "comparison_verdict": "same",
+      "compared_public_gid": "D5/S3/Quantum/Measurement/RotationBoxes/SpinOneRotationBoxes.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "Restricted equality from Theorem 1: finite A, card A ≥ 3, every real family, every real angle. RotationSpinOne bundles the five real Fourier coefficients, normalization, and both probability bounds; the upper bound is redundant by nonnegativity and unit sum. QuantumSpinOne uses Nat multiplicities including zero, one density state and one POVM. Public claim and result (lines 660–691, 968–972) assert exactly this equivalence, not the pure balanced qutrit witness."
+    },
+    "balanced-qutrit": {
+      "comparison_verdict": "special case",
+      "compared_public_gid": "D5/S3/Quantum/Measurement/RotationBoxes/SpinOneRotationBoxes.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "Theorem 1. For every finite nonempty outcome type A and every family p : A → ℝ → ℝ, quantum spin-one realizability with arbitrary finite frequency multiplicities is equivalent to pointwise nonnegativity, normalization, and real trigonometric degree at most two. In the rotation-to-quantum direction, require one POVM and an explicit pure state with vector (√t, √(1−2t), √t), 0 ≤ t ≤ 1/2, on the diagonal −1,0,1 representation. t and the POVM may depend on p. Include singleton and binary types and both singular support endpoints. The public result is an exact match only for equality with |A| ≥ 3. Its private rotation_quantum and gram_family_quantum use Nonempty A and construct a pure vector internally, but return the general quantum predicate without exposing the balanced witness. Reuse those proofs and their support whitening rather than reprising the ≥3 result."
+    },
+    "scalar-gram": {
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "Lemma 2: for all five real coefficients with pointwise nonnegativity on ℝ, there is a Hermitian PSD complex Fin 3 matrix whose quadratic form matches the full degree-at-most-two polynomial at every angle, including identically zero and lower degrees. Exact private theorem nonnegative_trig2_gram (line 429) appears in the frozen state; no public matching GID. gramPolynomial is the coefficient expansion of the quadratic form, as shown at lines 693–717. No duplicate proof request."
+    },
+    "diagonal-sum": {
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "Lemma 3: for every finite positive Gram family whose quadratic forms sum to one at all real angles, preserve each polynomial with PSD replacements whose sum is diagonal, trace-one and has equal outer diagonal entries. The private simultaneous_diagonal_normalization (line 175) has these hypotheses and conclusions; nonnegativity of the diagonal follows from PSD of the sum. Empty A cannot meet the normalization hypothesis. Frozen private helper, no public matching GID and no duplicate proof request."
+    },
+    "postprocessing": {
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "Corollary 4. For finite nonempty outcome types A and B, any given pure-state spin-one realization of p with effects E_a and any K(b|a) ≥ 0 with ∑_b K(b|a) = 1 admit effects F_b = ∑_a K(b|a) E_a forming a POVM, with Born probabilities ∑_a K(b|a) p_a(θ) for all b and real θ. Keep the given state and representation, including zero entries of K and singleton types. SpinOneRotationBoxes.result asserts existence of realizations, not preservation of a specified realization under an arbitrary column-stochastic relabeling. No exact public theorem was located in the scoped measurement and rotation-box search."
+    },
+    "lower-spin": {
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "Corollary 5. For each finite nonempty A, Q₀ᴬ = R₀ᴬ and Q₁/₂ᴬ = R₁/₂ᴬ. Here R consists of normalized nonnegative real families of degree at most zero and one, respectively. For spin zero realize all constant families in dimension one with state 1. For spin one-half realize all degree-one families with Uθ = diag(e^(−iθ/2), e^(iθ/2)) and the fixed pure vector (1,1)/√2, varying only the POVM. Include constants and singleton A. The inspected spin-one predicate has different allowable frequencies and does not state either lower-spin equality or the fixed equatorial realization."
+    },
+    "gram-feasibility": {
+      "comparison_verdict": "variant",
+      "compared_public_gid": "D5/S3/Quantum/Measurement/RotationBoxes/SpinOneRotationBoxes.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "Corollary 6. For finite nonempty A and a prescribed real degree-at-most-two Fourier family, quantum spin-one realizability is equivalent to the existence of one complex 3×3 PSD Q_a per outcome with v(θ)* Q_a v(θ) equal to the prescribed polynomial for each a and θ, and the represented polynomials summing to one. Do not impose a diagonal sum on the input matrices. Both directions must include singleton, binary and singular Gram families. SpinOneRotationBoxes.result is equality against pointwise polynomial constraints for |A| ≥ 3, not an explicit Gram-feasibility equivalence. Private nonnegative_trig2_gram, simultaneous_diagonal_normalization and gram_family_quantum supply reusable proof steps, not the requested public interface."
+    },
+    "dimension-three": {
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "Corollary 7. Let p₊(θ)=1/2+(cos θ+cos 2θ)/8 and p₋=1−p₊. This family has a spin-one realization, but none on any Hilbert space of dimension at most two with frequency labels drawn from −1,0,1, allowing zero multiplicities and repeated labels. States can be mixed and the effects arbitrary positive normalized binary effects. The public spin-one equality assumes at least three outcomes and has no dimension lower bound. POVM outcome-count constraints are not bounds on the dimension of this rotation representation."
+    },
+    "no-fixed-state": {
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "Corollary 8. For every fixed finite spin-one representation with arbitrary finite multiplicities and every fixed density state, there exists a binary spin-one family that is not realizable by changing only the POVM. It suffices to show that no one state and representation can realize both plus curves (1+cos 2θ)/2 and (1+cos θ)/2 with their complements. The conclusion applies in particular to every balanced pure state parameter t, including its endpoints. The public spin-one result chooses the state after the family; it does not make or negate a universal fixed-state claim. The previously known no-linear-embedding result is a different assertion."
+    },
+    "four-track-boundary": {
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "Corollary 9. Let w=(1,e^(iθ),e^(2iθ),e^(3iθ))ᵀ and J₄ be coordinate reversal. Exhibit a positive definite C with w* C w=1 at every real θ but (C+J₄ Cᵀ J₄)/2 not diagonal. The source witness is I₄/4 plus a symmetric tridiagonal perturbation with zero diagonal and neighboring entries (1,−2,1)/16; it is fixed by reversal-transpose and C ⪰ I₄/16. The public spin-one theorem and its private simultaneous_diagonal_normalization operate on three tracks; no four-track counterexample is stated. Do not conflate this with an impossibility of all higher-spin quantum realizations."
+    }
+  }
+}
